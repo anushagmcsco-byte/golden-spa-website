@@ -1,0 +1,6 @@
+{
+  "name": "Golden Spa Dharwad",
+  "description": "Luxurious wellness spa in Dharwad offering rejuvenating massages, Ayurvedic treatments, facials, and expert therapies with complete admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
